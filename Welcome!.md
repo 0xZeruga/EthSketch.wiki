@@ -4,6 +4,6 @@ The aim of EthSketch is to create an application built on the Ethereum network t
 
 We are currently three developers working on this on our sparetime. Are you intrested in joining the project?
 
-Then join us on **[Discord](https://discord.gg/g39gtk)**
+Then join us on **[Discord](https://discord.gg/54ZDHUs)**
 
 Best Regards, AurhinDev
